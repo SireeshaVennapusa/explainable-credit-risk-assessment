@@ -63,8 +63,8 @@ credit_risk_assessment/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd credit_risk_assessment
+git clone https://github.com/SireeshaVennapusa/explainable-credit-risk-assessment.git
+cd explainable-credit-risk-assessment
 ```
 
 2. Create and activate a virtual environment.
