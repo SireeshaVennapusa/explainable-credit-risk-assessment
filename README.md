@@ -54,6 +54,20 @@ The classification threshold was tuned to balance precision and recall for the d
 - SHAP
 - FastAPI
 - Streamlit
+- Python 3.12
+- Git
+
+## Tested Environment
+
+The project was tested using:
+
+- Python 3.12.10
+- Pandas 2.2.3
+- NumPy 2.5.5
+- Scikit-learn 1.6.1
+- XGBoost 3.4.1
+- SHAP 0.54.1
+- Joblib 1.6.0
 
 ## Project Structure
 
