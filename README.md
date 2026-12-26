@@ -161,10 +161,17 @@ The application identifies the top five features influencing each individual pre
 
 SHAP explanations describe how features contribute to the model's predictions. They do not establish causal relationships.
 
-
 ## Dataset
 
-The project uses the Home Credit Default Risk dataset from Kaggle.
+This project uses the [Home Credit Default Risk dataset](https://www.kaggle.com/competitions/home-credit-default-risk/data) from Kaggle.
+
+The dataset contains applicant information, financial attributes, and loan repayment behavior. The target variable `TARGET` indicates whether an applicant experienced a loan repayment difficulty.
+
+- `TARGET = 0`: No recorded repayment difficulty.
+- `TARGET = 1`: Repayment difficulty recorded.
+
+The dataset is used for educational and machine learning experimentation purposes.
+
 
 ## Limitations
 
