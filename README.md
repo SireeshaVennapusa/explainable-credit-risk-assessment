@@ -131,7 +131,18 @@ http://localhost:8501
 
 ## Explainable AI
 
-SHAP (SHapley Additive exPlanations) is used to explain individual model predictions by identifying the features that contribute most strongly to the model's output.
+## Explainable AI (SHAP)
+
+SHAP (SHapley Additive exPlanations) is used to interpret the predictions made by the trained XGBoost model.
+
+The application identifies the top five features influencing each individual prediction and displays their SHAP values.
+
+- **Positive SHAP value:** Pushes the model output towards a higher predicted default risk.
+- **Negative SHAP value:** Pushes the model output towards a lower predicted default risk.
+- **Feature importance:** Helps identify which input features have the strongest influence on an individual prediction.
+
+SHAP explanations describe how features contribute to the model's predictions. They do not establish causal relationships.
+
 
 ## Dataset
 
