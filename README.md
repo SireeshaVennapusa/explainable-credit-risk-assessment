@@ -14,8 +14,6 @@ An end-to-end Machine Learning application that predicts the likelihood of loan 
 
 ## Model Performance
 
-## Model Performance
-
 The tuned XGBoost model was evaluated on a held-out test set using a classification threshold of 0.70.
 
 | Metric | Result |
