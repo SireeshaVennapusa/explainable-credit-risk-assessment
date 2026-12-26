@@ -70,9 +70,6 @@ The project was tested using:
 ## Project Structure
 
 ```text
-## Project Structure
-
-```text
 credit_risk_assessment/
 ├── credit_risk_model/
 │   ├── xgboost_model.json
@@ -95,7 +92,7 @@ credit_risk_assessment/
 ├── feature_details.txt
 ├── .gitignore
 └── README.md
-```
+
 ```
 
 ## Installation
