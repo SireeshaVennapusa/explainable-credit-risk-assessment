@@ -14,6 +14,10 @@ An end-to-end Machine Learning application that predicts the likelihood of loan 
 
 ## Model Performance
 
+## Model Performance
+
+The tuned XGBoost model was evaluated on a held-out test set using a classification threshold of 0.70.
+
 | Metric | Result |
 |---|---:|
 | ROC-AUC | 0.7599 |
@@ -21,9 +25,26 @@ An end-to-end Machine Learning application that predicts the likelihood of loan 
 | Accuracy | 87% |
 | Default-class Precision | 27% |
 | Default-class Recall | 35% |
+| Default-class F1-score | 31% |
 | Classification Threshold | 0.70 |
 
-*Results are from the held-out test set. Performance should be interpreted in the context of the dataset's class imbalance.*
+### Confusion Matrix
+
+| | Predicted Non-Default | Predicted Default |
+|---|---:|---:|
+| Actual Non-Default | 51,894 | 4,644 |
+| Actual Default | 3,212 | 1,753 |
+
+### Performance Interpretation
+
+- The model correctly identifies 1,753 actual defaults out of 4,965.
+- Default-class recall of approximately 35% indicates that the model identifies about one-third of actual defaults.
+- The 27% precision indicates that some predicted defaults are actually non-defaults.
+- PR-AUC is included because the dataset has an imbalanced target distribution.
+
+The classification threshold was tuned to balance precision and recall for the default class. The selected threshold of 0.70 is used by the deployed application.
+
+*These results represent model performance on the held-out test set. The system is an educational prototype and is not intended for real-world lending decisions.*
 
 ## Technology Stack
 - Python
