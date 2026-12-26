@@ -58,6 +58,9 @@ The classification threshold was tuned to balance precision and recall for the d
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 credit_risk_assessment/
 ├── credit_risk_model/
 │   ├── xgboost_model.json
@@ -69,14 +72,18 @@ credit_risk_assessment/
 │   ├── numerical_cols.pkl
 │   ├── categorical_cols.pkl
 │   └── feature_names.pkl
+├── screenshots/
+│   ├── api_prediction.png
+│   └── streamlit_app.jpeg
 ├── api.py
 ├── app.py
 ├── predict.py
-├── requirements.txt
 ├── test_api.py
+├── requirements.txt
 ├── feature_details.txt
 ├── .gitignore
 └── README.md
+```
 ```
 
 ## Installation
