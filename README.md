@@ -111,18 +111,34 @@ credit_risk_assessment/
 ```bash
 git clone https://github.com/SireeshaVennapusa/explainable-credit-risk-assessment.git
 cd explainable-credit-risk-assessment
+```
 
-2. Create and activate a virtual environment.
+### 2. Create a virtual environment
+
+```bash
 python -m venv .venv
+```
+
+### 3. Activate the environment
+
+**Windows (PowerShell):**
+
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+
+**Linux/macOS:**
+
+```bash
 source .venv/bin/activate
+```
 
-3. Install dependencies:
+### 4. Install dependencies
 
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-
-
+```
 
 ## Run the Application
 
