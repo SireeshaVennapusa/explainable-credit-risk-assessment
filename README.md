@@ -122,3 +122,11 @@ Vennapusa Sireesha
 M.Tech Data Science Student | Delhi Technological University
 - GitHub: https://github.com/SireeshaVennapusa
 - LinkedIn: https://www.linkedin.com/in/v-sireesha-521b9a240
+
+## Application Screenshots
+
+### Streamlit Web Application
+![Streamlit Application](screenshots/streamlit_app.jpeg)
+
+### FastAPI Swagger Documentation
+![FastAPI Prediction](screenshots/api_prediction.png)
