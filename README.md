@@ -60,20 +60,27 @@ credit_risk_assessment/
 
 ## Installation
 
-1. Clone the repository:
+### Prerequisites
+- Python 3.12
+- Git
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/SireeshaVennapusa/explainable-credit-risk-assessment.git
 cd explainable-credit-risk-assessment
-```
 
 2. Create and activate a virtual environment.
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+source .venv/bin/activate
 
 3. Install dependencies:
 
-```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
+
+
 
 ## Run the Application
 
