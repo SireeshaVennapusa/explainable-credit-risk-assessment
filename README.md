@@ -182,8 +182,6 @@ API test passed successfully!
 
 This test sends sample applicant data to the prediction API and verifies the response.
 
-## Explainable AI
-
 ## Explainable AI (SHAP)
 
 SHAP (SHapley Additive exPlanations) is used to interpret the predictions made by the trained XGBoost model.
