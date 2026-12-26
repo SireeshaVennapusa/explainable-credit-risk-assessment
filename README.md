@@ -128,6 +128,24 @@ Open:
 ```text
 http://localhost:8501
 ```
+### Run API Test
+
+Make sure the FastAPI backend is running in another terminal.
+
+Run the automated API test:
+
+```bash
+python test_api.py
+```
+
+Expected output:
+
+```text
+Status Code: 200
+API test passed successfully!
+```
+
+This test sends sample applicant data to the prediction API and verifies the response.
 
 ## Explainable AI
 
