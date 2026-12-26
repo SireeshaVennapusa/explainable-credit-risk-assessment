@@ -92,7 +92,6 @@ credit_risk_assessment/
 ├── feature_details.txt
 ├── .gitignore
 └── README.md
-
 ```
 
 ## Installation
@@ -137,7 +136,7 @@ pip install -r requirements.txt
 
 ## Run the Application
 
-Start the FastAPI backend:
+### 1. Start the FastAPI backend
 
 ```bash
 python -m uvicorn api:app --reload
@@ -145,26 +144,25 @@ python -m uvicorn api:app --reload
 
 Open the API documentation:
 
-```text
 http://127.0.0.1:8000/docs
-```
 
-In a second terminal, start Streamlit:
+### 2. Start the Streamlit frontend
+
+Open a second terminal, activate the virtual environment, and run:
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Open:
+Open the application:
 
-```text
 http://localhost:8501
-```
-### Run API Test
+
+### 3. Run API Test
 
 Make sure the FastAPI backend is running in another terminal.
 
-Run the automated API test:
+Execute:
 
 ```bash
 python test_api.py
@@ -181,7 +179,7 @@ This test sends sample applicant data to the prediction API and verifies the res
 
 ## Explainable AI (SHAP)
 
-SHAP (SHapley Additive exPlanations) is used to interpret the predictions made by the trained XGBoost model.
+SHAP (SHapley Additive exPlanations) is used to interpret predictions made by the trained XGBoost model.
 
 The application identifies the top five features influencing each individual prediction and displays their SHAP values.
 
@@ -189,19 +187,18 @@ The application identifies the top five features influencing each individual pre
 - **Negative SHAP value:** Pushes the model output towards a lower predicted default risk.
 - **Feature importance:** Helps identify which input features have the strongest influence on an individual prediction.
 
-SHAP explanations describe how features contribute to the model's predictions. They do not establish causal relationships.
+SHAP explanations describe how features contribute to model predictions. They do not establish causal relationships.
 
 ## Dataset
 
 This project uses the [Home Credit Default Risk dataset](https://www.kaggle.com/competitions/home-credit-default-risk/data) from Kaggle.
 
-The dataset contains applicant information, financial attributes, and loan repayment behavior. The target variable `TARGET` indicates whether an applicant experienced a loan repayment difficulty.
+The dataset contains applicant information, financial attributes, and loan repayment behavior. The target variable `TARGET` indicates whether an applicant experienced loan repayment difficulty.
 
 - `TARGET = 0`: No recorded repayment difficulty.
 - `TARGET = 1`: Repayment difficulty recorded.
 
 The dataset is used for educational and machine learning experimentation purposes.
-
 
 ## Limitations
 
@@ -212,15 +209,19 @@ The dataset is used for educational and machine learning experimentation purpose
 
 ## Author
 
-Vennapusa Sireesha
-M.Tech Data Science Student | Delhi Technological University
-- GitHub: https://github.com/SireeshaVennapusa
-- LinkedIn: https://www.linkedin.com/in/v-sireesha-521b9a240
+**Vennapusa Sireesha**  
+M.Tech Data Science Student  
+Delhi Technological University
+
+- GitHub: [SireeshaVennapusa](https://github.com/SireeshaVennapusa)
+- LinkedIn: [V. Sireesha](https://www.linkedin.com/in/v-sireesha-521b9a240)
 
 ## Application Screenshots
 
 ### Streamlit Web Application
+
 ![Streamlit Application](screenshots/streamlit_app.jpeg)
 
 ### FastAPI Swagger Documentation
+
 ![FastAPI Prediction](screenshots/api_prediction.png)
