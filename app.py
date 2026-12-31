@@ -10,11 +10,13 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = os.getenv(
-    "API_URL",
-    "http://127.0.0.1:8000/predict"
-)
-
+try:
+    API_URL = st.secrets["API_URL"]
+except (KeyError, FileNotFoundError):
+    API_URL = os.getenv(
+        "API_URL",
+        "http://127.0.0.1:8000/predict"
+    )
 # ---------------- HEADER ----------------
 
 st.title("💳 AI-Based Credit Risk Assessment")
