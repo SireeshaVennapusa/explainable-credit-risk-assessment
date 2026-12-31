@@ -3,6 +3,17 @@
 ## Project Overview
 An end-to-end Machine Learning application that predicts the likelihood of loan default using an XGBoost classifier. The application provides model explanations using SHAP and allows users to obtain predictions through an interactive Streamlit interface.
 
+
+## Live Demo
+
+- **Streamlit Web Application:** [Try the Credit Risk Assessment App](https://explainable-credit-risk-assessment-edmbr6dzn7zjwcjsyu9ryx.streamlit.app/)
+- **FastAPI Backend:** https://credit-risk-api-lksw.onrender.com
+- **API Documentation:** https://credit-risk-api-lksw.onrender.com/docs
+
+The application uses a Streamlit frontend connected to a FastAPI backend. Users can enter applicant details, receive a loan default risk prediction, and view SHAP-based explanations for the prediction.
+
+Note: The application is an educational prototype and is not intended for real-world lending decisions.
+
 ## Key Features
 - Credit default prediction using a tuned XGBoost model.
 - Data preprocessing with numerical and categorical imputation, encoding, and scaling.
